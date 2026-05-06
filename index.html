@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2026 Tesla Model Y — Buyer's Guide</title>
+<meta name="description" content="Complete buyer's guide to the 2026 Tesla Model Y lineup — all 5 trims compared, pros and cons, who should buy each, full spec table, and a quick decision tool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #ffffff;
+  --bg-2: #f7f7f8;
+  --bg-dark: #0a0a0c;
+  --bg-dark-2: #15161a;
+  --ink: #0a0a0c;
+  --ink-2: #3b3f47;
+  --ink-3: #6b727b;
+  --line: #e6e6e8;
+  --line-strong: #d0d0d4;
+  --accent: #cc0000;
+  --accent-2: #e82127;
+  --pos: #1d8348;
+  --neg: #b14c3a;
+  --neg-bg: #fbeae6;
+  --pos-bg: #e7f4ec;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04), 0 0 0 1px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.06), 0 0 0 1px rgba(0,0,0,0.05);
+  --shadow-lg: 0 14px 40px rgba(0,0,0,0.10), 0 0 0 1px rgba(0,0,0,0.05);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img, svg, table { max-width: 100%; }
+h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 .4em; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.8rem); font-weight: 700; letter-spacing: -0.035em; }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); }
+h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); }
+.mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+/* nav */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  max-width: 1280px; margin: 0 auto; padding: 14px 24px;
+  display: flex; align-items: center; gap: 20px;
+}
+.nav-brand { display: flex; align-items: center; gap: 10px; font-size: .95rem; font-weight: 600; letter-spacing: -0.01em; flex-shrink: 0; }
+.nav-brand-mark {
+  width: 24px; height: 18px; background: var(--accent);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  flex-shrink: 0;
+}
+.nav-links {
+  display: flex; gap: 4px; overflow-x: auto;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; flex: 1;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  font-size: 0.86rem; color: var(--ink-2); text-decoration: none;
+  padding: 8px 12px; border-radius: 6px; transition: all .12s;
+  white-space: nowrap; flex-shrink: 0;
+}
+.nav-links a:hover { background: var(--bg-2); color: var(--ink); }
+.nav-links a.active { color: var(--accent); background: rgba(204,0,0,0.06); }
+@media (max-width: 720px) {
+  .nav-inner { padding: 12px 16px; gap: 10px; flex-wrap: wrap; }
+  .nav-brand { width: 100%; }
+  .nav-links { width: 100%; padding-bottom: 4px; }
+  .nav-links a { padding: 6px 10px; font-size: 0.8rem; }
+}
+
+/* container */
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 700px) { .container { padding: 0 16px; } }
+section { padding: 96px 0; border-bottom: 1px solid var(--line); }
+section:last-of-type { border-bottom: none; }
+@media (max-width: 700px) { section { padding: 56px 0; } }
+
+/* HERO */
+.hero {
+  background: var(--bg-dark);
+  color: white;
+  position: relative;
+  overflow: hidden;
+  padding: 140px 0 96px;
+  border-bottom: none;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(232,33,39,0.18), transparent 50%),
+    radial-gradient(ellipse at 80% 90%, rgba(255,255,255,0.05), transparent 60%);
+  pointer-events: none;
+}
+.hero-inner { position: relative; z-index: 1; }
+.hero .eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .8rem; font-weight: 500; letter-spacing: .15em;
+  text-transform: uppercase; color: rgba(255,255,255,0.6);
+  margin-bottom: 24px;
+}
+.hero .eyebrow::before {
+  content: ''; width: 24px; height: 1px; background: var(--accent);
+}
+.hero h1 {
+  background: linear-gradient(180deg, white 0%, rgba(255,255,255,0.85) 100%);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent;
+  margin-bottom: 24px;
+}
+.hero p {
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  color: rgba(255,255,255,0.7); max-width: 720px;
+  margin: 0 0 40px;
+}
+.hero-meta {
+  display: flex; gap: 16px; flex-wrap: wrap;
+  font-size: .85rem; color: rgba(255,255,255,0.55);
+}
+.hero-meta span::before { content: '· '; margin-right: 4px; }
+.hero-meta span:first-child::before { content: ''; margin: 0; }
+
+.hero-stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+  margin-top: 64px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.hero-stat { padding: 24px 24px 24px 0; border-right: 1px solid rgba(255,255,255,0.1); }
+.hero-stat:last-child { border-right: none; }
+.hero-stat-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: rgba(255,255,255,0.5); margin-bottom: 6px; }
+.hero-stat-value { font-size: clamp(1.4rem, 2.8vw, 2rem); font-weight: 700; letter-spacing: -0.02em; }
+.hero-stat-sub { font-size: .8rem; color: rgba(255,255,255,0.55); margin-top: 2px; }
+@media (max-width: 800px) {
+  .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 0; }
+  .hero-stat:nth-child(2) { border-right: none; }
+  .hero-stat:nth-child(1), .hero-stat:nth-child(2) { border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 24px; }
+  .hero-stat:nth-child(3), .hero-stat:nth-child(4) { padding-top: 24px; }
+}
+
+/* section heads */
+.eyebrow {
+  display: inline-block; font-size: .75rem; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase;
+  color: var(--ink-3); margin-bottom: 12px;
+}
+.section-head { margin-bottom: 48px; max-width: 760px; }
+.section-head h2 { margin-bottom: 12px; }
+.section-head p { color: var(--ink-3); font-size: 1.05rem; max-width: 640px; }
+
+/* pricing strip */
+.pricing-strip {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+  border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+  background: var(--bg-2);
+}
+.pricing-cell {
+  padding: 24px 20px;
+  background: white; border-right: 1px solid var(--line);
+  text-align: left;
+}
+.pricing-cell:last-child { border-right: none; }
+.pricing-cell .label {
+  font-size: .72rem; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--ink-3); margin-bottom: 8px;
+}
+.pricing-cell .price {
+  font-size: clamp(1.4rem, 2.4vw, 1.8rem); font-weight: 700;
+  letter-spacing: -0.02em; margin-bottom: 4px;
+}
+.pricing-cell .meta { font-size: .8rem; color: var(--ink-3); display: flex; gap: 12px; flex-wrap: wrap; }
+.pricing-cell .meta span { white-space: nowrap; }
+.pricing-cell.perf { background: var(--bg-dark); color: white; }
+.pricing-cell.perf .label { color: rgba(255,255,255,0.5); }
+.pricing-cell.perf .price { color: white; }
+.pricing-cell.perf .meta { color: rgba(255,255,255,0.6); }
+@media (max-width: 900px) { .pricing-strip { grid-template-columns: repeat(2, 1fr); } .pricing-cell { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); } .pricing-cell:nth-child(2n) { border-right: none; } .pricing-cell:nth-last-child(-n+2) { border-bottom: none; } }
+@media (max-width: 500px) { .pricing-strip { grid-template-columns: 1fr; } .pricing-cell { border-right: none; border-bottom: 1px solid var(--line); } .pricing-cell:last-child { border-bottom: none; } }
+
+/* trim cards */
+.trim-card {
+  background: white; border: 1px solid var(--line); border-radius: 16px;
+  padding: 36px; margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow .2s, transform .2s;
+}
+.trim-card:hover { box-shadow: var(--shadow-md); }
+.trim-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; margin-bottom: 24px; flex-wrap: wrap; }
+.trim-name { font-size: clamp(1.4rem, 2.6vw, 1.9rem); font-weight: 700; letter-spacing: -0.02em; margin: 0 0 4px; }
+.trim-tagline { color: var(--ink-3); font-size: .98rem; }
+.trim-price-block { text-align: right; flex-shrink: 0; }
+.trim-price { font-size: clamp(1.6rem, 2.8vw, 2rem); font-weight: 700; letter-spacing: -0.02em; }
+.trim-price-meta { font-size: .78rem; color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; margin-top: 2px; }
+
+.trim-key-specs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 24px; }
+.trim-spec .lbl { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); margin-bottom: 4px; }
+.trim-spec .val { font-weight: 600; font-size: 1.05rem; }
+@media (max-width: 700px) { .trim-key-specs { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+
+.proscons { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+.proscons > div { padding: 18px 22px; border-radius: 12px; }
+.proscons .pros { background: var(--pos-bg); }
+.proscons .cons { background: var(--neg-bg); }
+.proscons h4 { font-size: .82rem; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 12px; }
+.proscons .pros h4 { color: var(--pos); }
+.proscons .cons h4 { color: var(--neg); }
+.proscons ul { list-style: none; padding: 0; margin: 0; }
+.proscons li { font-size: .92rem; color: var(--ink); padding-left: 22px; position: relative; margin-bottom: 8px; line-height: 1.45; }
+.proscons li:last-child { margin-bottom: 0; }
+.proscons .pros li::before { content: '✓'; position: absolute; left: 0; color: var(--pos); font-weight: 700; }
+.proscons .cons li::before { content: '✕'; position: absolute; left: 0; color: var(--neg); font-weight: 700; }
+@media (max-width: 700px) { .proscons { grid-template-columns: 1fr; gap: 12px; } }
+
+.who-buy { background: var(--bg-2); border-radius: 12px; padding: 20px 24px; }
+.who-buy h4 { font-size: .82rem; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 12px; color: var(--ink-2); }
+.who-buy ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.who-buy li { font-size: .94rem; color: var(--ink); padding-left: 24px; position: relative; }
+.who-buy li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+
+/* perf trim emphasis */
+.trim-card.perf {
+  background: linear-gradient(135deg, #0a0a0c 0%, #1a1a1d 100%);
+  color: white; border-color: #2a2a2e;
+}
+.trim-card.perf .trim-tagline,
+.trim-card.perf .trim-spec .lbl,
+.trim-card.perf .trim-price-meta { color: rgba(255,255,255,0.5); }
+.trim-card.perf .trim-key-specs { border-color: rgba(255,255,255,0.1); }
+.trim-card.perf .who-buy { background: rgba(255,255,255,0.05); }
+.trim-card.perf .who-buy h4 { color: rgba(255,255,255,0.6); }
+.trim-card.perf .who-buy li { color: white; }
+
+/* spec comparison table */
+.spec-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: white; }
+.spec-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.spec-table th, .spec-table td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; vertical-align: middle; }
+.spec-table thead th { background: var(--bg-2); font-weight: 600; font-size: .82rem; letter-spacing: .02em; }
+.spec-table tbody tr:last-child td { border-bottom: none; }
+.spec-table tbody tr:hover { background: var(--bg-2); }
+.spec-table .row-label { font-weight: 600; color: var(--ink); position: sticky; left: 0; background: white; z-index: 1; }
+.spec-table tbody tr:hover .row-label { background: var(--bg-2); }
+.spec-table .yes { color: var(--pos); font-weight: 600; }
+.spec-table .no { color: var(--neg); }
+.spec-table .price-row td { font-size: 1.1rem; font-weight: 700; padding: 18px 16px; }
+.spec-table .price-row td.row-label { font-size: .82rem; }
+
+/* decision picker */
+.picker {
+  background: var(--bg-dark); color: white; border-radius: 18px;
+  padding: 48px; position: relative; overflow: hidden;
+}
+.picker::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 80% 20%, rgba(232,33,39,0.2), transparent 60%);
+  pointer-events: none;
+}
+.picker > * { position: relative; }
+.picker h2 { color: white; }
+.picker p { color: rgba(255,255,255,0.65); }
+.picker-options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 28px 0; }
+.picker-options button {
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+  color: white; padding: 16px 20px; border-radius: 12px; cursor: pointer;
+  font: inherit; font-weight: 500; text-align: left;
+  transition: all .15s; font-size: .95rem;
+}
+.picker-options button:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.2); }
+.picker-options button.selected { background: var(--accent); border-color: var(--accent); color: white; }
+.picker-result {
+  background: rgba(255,255,255,0.05); border-radius: 14px; padding: 24px 28px;
+  border: 1px solid rgba(255,255,255,0.1);
+  display: none;
+}
+.picker-result.show { display: block; }
+.picker-result .result-label { font-size: .72rem; letter-spacing: .15em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+.picker-result .result-trim { font-size: 1.6rem; font-weight: 700; color: white; letter-spacing: -0.02em; margin-bottom: 4px; }
+.picker-result .result-price { font-size: 1rem; color: rgba(255,255,255,0.65); margin-bottom: 12px; }
+.picker-result .result-rationale { color: rgba(255,255,255,0.8); font-size: .95rem; }
+@media (max-width: 700px) { .picker { padding: 32px 24px; } .picker-options { grid-template-columns: 1fr; } }
+
+/* takeaways */
+.takeaways {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+  border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: white;
+}
+.takeaway { padding: 28px; border-right: 1px solid var(--line); }
+.takeaway:last-child { border-right: none; }
+.takeaway-num {
+  font-size: 2.4rem; font-weight: 700; color: var(--accent);
+  letter-spacing: -0.04em; line-height: 1; margin-bottom: 16px;
+}
+.takeaway-title { font-weight: 600; margin-bottom: 6px; font-size: 1.05rem; }
+.takeaway-body { font-size: .9rem; color: var(--ink-3); }
+@media (max-width: 1100px) {
+  .takeaways { grid-template-columns: repeat(2, 1fr); }
+  .takeaway { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .takeaway:nth-child(2n) { border-right: none; }
+  .takeaway:nth-last-child(-n+1) { border-bottom: none; }
+}
+@media (max-width: 600px) {
+  .takeaways { grid-template-columns: 1fr; }
+  .takeaway { border-right: none; }
+}
+
+footer { background: var(--bg-dark); color: rgba(255,255,255,0.6); padding: 48px 0; font-size: .88rem; }
+footer h4 { color: white; font-size: 1rem; }
+footer a { color: rgba(255,255,255,0.85); text-decoration: none; }
+footer a:hover { color: white; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; }
+@media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* scroll reveal */
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s, transform .6s; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+@media print {
+  .nav, .picker { display: none !important; }
+  body { background: white; color: black; }
+  section { padding: 24px 0; page-break-inside: avoid; }
+  .trim-card { break-inside: avoid; box-shadow: none; }
+  .hero { background: white; color: black; padding: 24px 0; }
+  .hero h1, .hero p { color: black; }
+  .hero h1 { -webkit-text-fill-color: black; }
+  .hero-stat { border-color: #ddd !important; }
+  .hero-stat-label, .hero-stat-sub { color: #555 !important; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <span class="nav-brand-mark"></span>
+      <span>2026 Model Y Buyer's Guide</span>
+    </div>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#picker">Decision tool</a>
+      <a href="#trims">All 5 trims</a>
+      <a href="#specs">Spec comparison</a>
+      <a href="#takeaways">Takeaways</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="overview">
+  <div class="container hero-inner">
+    <span class="eyebrow">May 2026 · MSRP before incentives</span>
+    <h1>The 2026 Tesla<br>Model Y, decoded.</h1>
+    <p>The mid-cycle "Juniper" refresh brought a restyled exterior, upgraded interior across all trims, more range, and an expanded lineup. Here's every version compared — pricing, specs, pros, cons, and exactly who each one is built for.</p>
+    <div class="hero-meta">
+      <span>5 trims</span>
+      <span>$39,990 → $57,490</span>
+      <span>3.3 to 6.8 sec 0–60</span>
+      <span>294 to 357 mi range</span>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-label">Lineup starts at</div>
+        <div class="hero-stat-value">$39,990</div>
+        <div class="hero-stat-sub">Base RWD</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">Top range</div>
+        <div class="hero-stat-value">357 mi</div>
+        <div class="hero-stat-sub">Premium RWD</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">Quickest</div>
+        <div class="hero-stat-value">3.3 s</div>
+        <div class="hero-stat-sub">Performance AWD 0–60</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">FSD add-on</div>
+        <div class="hero-stat-value">$8,000</div>
+        <div class="hero-stat-sub">Available on every trim</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING STRIP -->
+<section id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Pricing at a glance</span>
+      <h2>Five configurations, one platform.</h2>
+      <p>Same Juniper refresh across the board. The differences are in drivetrain, interior tier, and how hard the car wants to drive itself into the future.</p>
+    </div>
+    <div class="pricing-strip">
+      <div class="pricing-cell">
+        <div class="label">Base · RWD</div>
+        <div class="price">$39,990</div>
+        <div class="meta"><span>6.8 s</span><span>321 mi</span></div>
+      </div>
+      <div class="pricing-cell">
+        <div class="label">Base · AWD</div>
+        <div class="price">$41,990</div>
+        <div class="meta"><span>4.6 s</span><span>294 mi</span></div>
+      </div>
+      <div class="pricing-cell">
+        <div class="label">Premium · RWD</div>
+        <div class="price">$44,990</div>
+        <div class="meta"><span>5.4 s</span><span>357 mi</span></div>
+      </div>
+      <div class="pricing-cell">
+        <div class="label">Premium · AWD</div>
+        <div class="price">$48,990</div>
+        <div class="meta"><span>4.6 s</span><span>327 mi</span></div>
+      </div>
+      <div class="pricing-cell perf">
+        <div class="label">Performance · AWD</div>
+        <div class="price">$57,490</div>
+        <div class="meta"><span>3.3 s</span><span>306 mi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DECISION PICKER -->
+<section id="picker">
+  <div class="container">
+    <div class="picker">
+      <span class="eyebrow" style="color:rgba(255,255,255,0.7);">Decision tool</span>
+      <h2>What matters most to you?</h2>
+      <p>Pick a priority and we'll point you at the right trim.</p>
+
+      <div class="picker-options" id="pickerOptions">
+        <button data-key="price">💰 Lowest possible price</button>
+        <button data-key="awd-cheap">❄️ AWD on a tight budget</button>
+        <button data-key="range">🔋 Maximum range</button>
+        <button data-key="all-around">⭐ Best all-around (warm climate)</button>
+        <button data-key="cold-luxury">🌨️ Cold climate + luxury interior</button>
+        <button data-key="family">👨‍👩‍👧‍👦 Family of 6 or 7</button>
+        <button data-key="speed">⚡ Fastest acceleration</button>
+        <button data-key="sport">🏎️ Sporty driving &amp; handling</button>
+        <button data-key="v2h">🏠 Backup power for the home</button>
+        <button data-key="autopilot">🤖 Full driver-assist features</button>
+      </div>
+
+      <div class="picker-result" id="pickerResult">
+        <div class="result-label">Recommended trim</div>
+        <div class="result-trim" id="resultTrim"></div>
+        <div class="result-price" id="resultPrice"></div>
+        <div class="result-rationale" id="resultRationale"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRIMS -->
+<section id="trims">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Trim by trim</span>
+      <h2>The five Model Ys, ranked by purpose.</h2>
+      <p>Each card has the price, the four numbers that matter, the honest pros and cons, and exactly who it's built for.</p>
+    </div>
+
+    <!-- Base RWD -->
+    <div class="trim-card reveal">
+      <div class="trim-header">
+        <div>
+          <h3 class="trim-name">Base RWD</h3>
+          <div class="trim-tagline">The most affordable way into the Model Y ecosystem.</div>
+        </div>
+        <div class="trim-price-block">
+          <div class="trim-price">$39,990</div>
+          <div class="trim-price-meta">Starting MSRP</div>
+        </div>
+      </div>
+      <div class="trim-key-specs">
+        <div class="trim-spec"><div class="lbl">0–60 mph</div><div class="val">6.8 sec</div></div>
+        <div class="trim-spec"><div class="lbl">EPA range</div><div class="val">321 mi</div></div>
+        <div class="trim-spec"><div class="lbl">Drivetrain</div><div class="val">Single motor</div></div>
+        <div class="trim-spec"><div class="lbl">Wheels</div><div class="val">18"</div></div>
+      </div>
+      <div class="proscons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Lowest purchase price in the lineup</li>
+            <li>321 miles of EPA range — excellent for daily driving</li>
+            <li>Same Juniper exterior refresh as every higher trim</li>
+            <li>Full Supercharger network access</li>
+            <li>Single-motor weight may improve real-world efficiency</li>
+            <li>Hands-free power liftgate and wireless charging included</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>No full Autopilot — only adaptive cruise + basic safety</li>
+            <li>Cloth/synthetic-leather interior feels less premium</li>
+            <li>15.4" touchscreen (smaller than 16" in Premium/Perf)</li>
+            <li>No rear passenger touchscreen</li>
+            <li>No seat ventilation or heated rear seats</li>
+            <li>No panoramic moonroof or ambient lighting</li>
+            <li>Slowest 0–60 in the lineup at 6.8 seconds</li>
+          </ul>
+        </div>
+      </div>
+      <div class="who-buy">
+        <h4>Who should buy this trim</h4>
+        <ul>
+          <li>Budget-conscious buyers who want an EV mainly for commuting</li>
+          <li>First-time Tesla owners wanting the core experience at the lowest cost</li>
+          <li>Solo drivers who rarely need rear-seat luxury</li>
+          <li>Buyers who plan to add FSD later as a subscription</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Base AWD -->
+    <div class="trim-card reveal">
+      <div class="trim-header">
+        <div>
+          <h3 class="trim-name">Base AWD</h3>
+          <div class="trim-tagline">All-weather confidence at a modest premium.</div>
+        </div>
+        <div class="trim-price-block">
+          <div class="trim-price">$41,990</div>
+          <div class="trim-price-meta">+$2,000 over RWD</div>
+        </div>
+      </div>
+      <div class="trim-key-specs">
+        <div class="trim-spec"><div class="lbl">0–60 mph</div><div class="val">4.6 sec</div></div>
+        <div class="trim-spec"><div class="lbl">EPA range</div><div class="val">294 mi</div></div>
+        <div class="trim-spec"><div class="lbl">Drivetrain</div><div class="val">Dual motor</div></div>
+        <div class="trim-spec"><div class="lbl">Wheels</div><div class="val">18"</div></div>
+      </div>
+      <div class="proscons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Dual-motor AWD — significantly better traction in rain/snow/ice</li>
+            <li>0–60 drops to 4.6 sec — meaningful real-world improvement</li>
+            <li>Only $2,000 more than RWD for big bad-weather capability gains</li>
+            <li>Dual-motor redundancy adds drivetrain reliability</li>
+            <li>Same entry-level price tier — AWD remains accessible</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Range dips to 294 miles — lowest in the lineup</li>
+            <li>Same basic interior as Base RWD</li>
+            <li>No full Autopilot, smaller screen, no premium amenities</li>
+            <li>No panoramic roof, ambient lighting, or premium audio</li>
+            <li>No seat ventilation or heated rear seats</li>
+          </ul>
+        </div>
+      </div>
+      <div class="who-buy">
+        <h4>Who should buy this trim</h4>
+        <ul>
+          <li>Buyers in cold or snowy climates where AWD is essential</li>
+          <li>Those who want extra performance + safety margin without upgrading the interior</li>
+          <li>Families with young children who want AWD assurance</li>
+          <li>Budget-aware buyers in regions with harsh winters</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Premium RWD -->
+    <div class="trim-card reveal">
+      <div class="trim-header">
+        <div>
+          <h3 class="trim-name">Premium RWD</h3>
+          <div class="trim-tagline">The hidden gem — best range with a fully elevated interior.</div>
+        </div>
+        <div class="trim-price-block">
+          <div class="trim-price">$44,990</div>
+          <div class="trim-price-meta">Best range in lineup</div>
+        </div>
+      </div>
+      <div class="trim-key-specs">
+        <div class="trim-spec"><div class="lbl">0–60 mph</div><div class="val">5.4 sec</div></div>
+        <div class="trim-spec"><div class="lbl">EPA range</div><div class="val">357 mi</div></div>
+        <div class="trim-spec"><div class="lbl">Drivetrain</div><div class="val">Single motor</div></div>
+        <div class="trim-spec"><div class="lbl">Wheels</div><div class="val">19"</div></div>
+      </div>
+      <div class="proscons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>357 miles EPA range — highest of any Model Y trim</li>
+            <li>16" touchscreen plus 8" rear passenger screen</li>
+            <li>Full Autopilot included as standard</li>
+            <li>15-speaker audio (vs. 7 in Base trims)</li>
+            <li>Heated AND ventilated front seats; heated rear seats</li>
+            <li>Power-reclining and folding 2nd-row seats</li>
+            <li>Panoramic moonroof and ambient interior lighting</li>
+            <li>Frequency-selective damping for a smoother ride</li>
+            <li>Best efficiency — single motor + largest battery</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>No AWD — less confident in snow or heavy rain</li>
+            <li>5.4 sec 0–60 noticeably slower than AWD variants</li>
+            <li>Third-row seat not available on this trim</li>
+            <li>No adaptive suspension (Performance exclusive)</li>
+            <li>No V2L/V2H bi-directional charging</li>
+          </ul>
+        </div>
+      </div>
+      <div class="who-buy">
+        <h4>Who should buy this trim</h4>
+        <ul>
+          <li>Range-conscious buyers who want every mile possible</li>
+          <li>Mild-climate drivers (CA, TX, FL) who don't need AWD</li>
+          <li>Families who use rear seats often and want the passenger screen</li>
+          <li>Audiophiles or tech enthusiasts who want the full interior upgrade</li>
+          <li>Anyone who wants the full Tesla experience in the best-range package</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Premium AWD -->
+    <div class="trim-card reveal">
+      <div class="trim-header">
+        <div>
+          <h3 class="trim-name">Premium AWD</h3>
+          <div class="trim-tagline">The sweet spot — luxury interior, AWD traction, real range.</div>
+        </div>
+        <div class="trim-price-block">
+          <div class="trim-price">$48,990</div>
+          <div class="trim-price-meta">Only trim with optional 3rd row</div>
+        </div>
+      </div>
+      <div class="trim-key-specs">
+        <div class="trim-spec"><div class="lbl">0–60 mph</div><div class="val">4.6 sec</div></div>
+        <div class="trim-spec"><div class="lbl">EPA range</div><div class="val">327 mi</div></div>
+        <div class="trim-spec"><div class="lbl">Drivetrain</div><div class="val">Dual motor</div></div>
+        <div class="trim-spec"><div class="lbl">Wheels</div><div class="val">19"</div></div>
+      </div>
+      <div class="proscons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>All-weather AWD paired with full premium interior</li>
+            <li>327 miles range — second best in the lineup</li>
+            <li>Only trim where optional 7-seat third row is available</li>
+            <li>Full Autopilot, 16" + 8" screens, 15 speakers</li>
+            <li>Heated/ventilated front seats; heated rear seats</li>
+            <li>Panoramic roof, ambient lighting, power-reclining rear seats</li>
+            <li>4.6 sec 0–60 is brisk for a family SUV</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Most expensive non-Performance trim at $48,990</li>
+            <li>Third-row option reduces cargo space</li>
+            <li>No adaptive suspension</li>
+            <li>No V2L/V2H bi-directional charging</li>
+            <li>Noticeably slower than Performance trim</li>
+          </ul>
+        </div>
+      </div>
+      <div class="who-buy">
+        <h4>Who should buy this trim</h4>
+        <ul>
+          <li>Families who need 6 or 7 seats (only trim with optional third row)</li>
+          <li>Buyers wanting the complete luxury package AND all-weather capability</li>
+          <li>Cold/snowy region drivers who want the full premium experience</li>
+          <li>The best all-around Model Y for most buyers, short of Performance</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Performance AWD -->
+    <div class="trim-card perf reveal">
+      <div class="trim-header">
+        <div>
+          <h3 class="trim-name">Performance AWD</h3>
+          <div class="trim-tagline">Maximum performance — the sports car of the Model Y lineup.</div>
+        </div>
+        <div class="trim-price-block">
+          <div class="trim-price">$57,490</div>
+          <div class="trim-price-meta">Top of the lineup</div>
+        </div>
+      </div>
+      <div class="trim-key-specs">
+        <div class="trim-spec"><div class="lbl">0–60 mph</div><div class="val">3.3 sec</div></div>
+        <div class="trim-spec"><div class="lbl">EPA range</div><div class="val">306 mi</div></div>
+        <div class="trim-spec"><div class="lbl">Top speed</div><div class="val">155 mph</div></div>
+        <div class="trim-spec"><div class="lbl">Wheels</div><div class="val">21"</div></div>
+      </div>
+      <div class="proscons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Blistering 3.3-sec 0–60 — supercar-rivaling acceleration</li>
+            <li>155 mph top speed (vs. 135 mph for all other trims)</li>
+            <li>Sport-tuned adaptive suspension (Standard + Sport modes)</li>
+            <li>V2L and V2H bi-directional charging — power your home</li>
+            <li>Exclusive carbon-fiber dashboard and door trim</li>
+            <li>Aluminum sport pedals, performance-specific front seats</li>
+            <li>21" wheels for an aggressive stance</li>
+            <li>Power-adjustable front-seat thigh support</li>
+            <li>All premium features included as standard</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Highest price — nearly $18,000 more than Base RWD</li>
+            <li>306 miles range — less than all three RWD variants</li>
+            <li>21" wheels mean firmer ride and pricier tires</li>
+            <li>Third-row seating not available</li>
+            <li>Larger wheels more susceptible to pothole damage</li>
+            <li>Overkill for most daily-driving needs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="who-buy">
+        <h4>Who should buy this trim</h4>
+        <ul>
+          <li>Performance enthusiasts who want the fastest practical SUV</li>
+          <li>Drivers who tow, track, or push spirited mountain roads</li>
+          <li>Tech-forward buyers who want V2H for home backup power</li>
+          <li>Those who prioritize driving dynamics over maximum range</li>
+          <li>Buyers who want the most exclusive interior touches</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEC TABLE -->
+<section id="specs">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Side-by-side</span>
+      <h2>Every spec, every trim.</h2>
+      <p>Scroll horizontally on smaller screens — the full table is below.</p>
+    </div>
+    <div class="spec-table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th class="row-label">Feature</th>
+            <th>Base RWD</th>
+            <th>Base AWD</th>
+            <th>Premium RWD</th>
+            <th>Premium AWD</th>
+            <th>Performance AWD</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="price-row"><td class="row-label">Starting price</td><td>$39,990</td><td>$41,990</td><td>$44,990</td><td>$48,990</td><td>$57,490</td></tr>
+          <tr><td class="row-label">Drivetrain</td><td>Single (RWD)</td><td>Dual (AWD)</td><td>Single (RWD)</td><td>Dual (AWD)</td><td>Dual (AWD)</td></tr>
+          <tr><td class="row-label">0–60 mph</td><td>6.8 s</td><td>4.6 s</td><td>5.4 s</td><td>4.6 s</td><td>3.3 s</td></tr>
+          <tr><td class="row-label">EPA range</td><td>321 mi</td><td>294 mi</td><td>357 mi</td><td>327 mi</td><td>306 mi</td></tr>
+          <tr><td class="row-label">Top speed</td><td>135 mph</td><td>135 mph</td><td>135 mph</td><td>135 mph</td><td>155 mph</td></tr>
+          <tr><td class="row-label">Wheels</td><td>18"</td><td>18"</td><td>19"</td><td>19"</td><td>21"</td></tr>
+          <tr><td class="row-label">Center screen</td><td>15.4"</td><td>15.4"</td><td>16"</td><td>16"</td><td>16"</td></tr>
+          <tr><td class="row-label">Rear screen</td><td class="no">—</td><td class="no">—</td><td class="yes">8"</td><td class="yes">8"</td><td class="yes">8"</td></tr>
+          <tr><td class="row-label">Seats</td><td>Cloth/syn leather</td><td>Cloth/syn leather</td><td>Perf. syn leather</td><td>Perf. syn leather</td><td>Sport (heated/vent)</td></tr>
+          <tr><td class="row-label">Heated seats</td><td>Front only</td><td>Front only</td><td>Front + rear</td><td>Front + rear</td><td>Front + rear</td></tr>
+          <tr><td class="row-label">Ventilated seats</td><td class="no">—</td><td class="no">—</td><td class="yes">Front</td><td class="yes">Front</td><td class="yes">Front + thigh</td></tr>
+          <tr><td class="row-label">2nd-row power recline</td><td class="no">—</td><td class="no">—</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td class="row-label">Ambient lighting</td><td class="no">—</td><td class="no">—</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td class="row-label">Speakers</td><td>7</td><td>7</td><td>15</td><td>15</td><td>15</td></tr>
+          <tr><td class="row-label">Suspension</td><td>Standard</td><td>Standard</td><td>Freq.-selective</td><td>Freq.-selective</td><td>Adaptive (Sport/Std)</td></tr>
+          <tr><td class="row-label">Adaptive suspension</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">Yes</td></tr>
+          <tr><td class="row-label">Driver assist</td><td>Adaptive cruise</td><td>Adaptive cruise</td><td>Autopilot</td><td>Autopilot</td><td>Autopilot</td></tr>
+          <tr><td class="row-label">Bi-directional charging</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">V2L &amp; V2H</td></tr>
+          <tr><td class="row-label">3rd row seat</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">Optional</td><td class="no">—</td></tr>
+          <tr><td class="row-label">Panoramic roof</td><td class="no">—</td><td class="no">—</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td class="row-label">Wireless chargers</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- KEY TAKEAWAYS -->
+<section id="takeaways">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">If you remember nothing else</span>
+      <h2>Five takeaways.</h2>
+    </div>
+    <div class="takeaways">
+      <div class="takeaway">
+        <div class="takeaway-num">01</div>
+        <div class="takeaway-title">Base RWD</div>
+        <div class="takeaway-body">The right entry point for budget buyers commuting in mild weather. Anything more is a "want," not a need.</div>
+      </div>
+      <div class="takeaway">
+        <div class="takeaway-num">02</div>
+        <div class="takeaway-title">Base AWD</div>
+        <div class="takeaway-body">Only makes sense if AWD is non-negotiable but the budget is tight. For most, the interior step up to Premium is worth it.</div>
+      </div>
+      <div class="takeaway">
+        <div class="takeaway-num">03</div>
+        <div class="takeaway-title">Premium RWD</div>
+        <div class="takeaway-body">The hidden gem — most range, full premium interior, Autopilot, all without paying for AWD you may not need.</div>
+      </div>
+      <div class="takeaway">
+        <div class="takeaway-num">04</div>
+        <div class="takeaway-title">Premium AWD</div>
+        <div class="takeaway-body">The best all-around pick for families — and the only trim where you can option the third row.</div>
+      </div>
+      <div class="takeaway">
+        <div class="takeaway-num">05</div>
+        <div class="takeaway-title">Performance AWD</div>
+        <div class="takeaway-body">For driving enthusiasts, V2H home-charging households, and anyone for whom 3.3-second launches are non-negotiable.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>About this guide</h4>
+        <p>Built from a complete 2026 Tesla Model Y buyer's guide covering all five Juniper-refresh trims, full specifications, pros and cons, and trim-by-trim recommendations. Independent — not affiliated with Tesla, Inc.</p>
+      </div>
+      <div>
+        <h4>Notes</h4>
+        <p>Prices are MSRP as of May 2026. FSD (Full Self-Driving Supervised) is an $8,000 add-on available on every trim. The federal $7,500 EV tax credit ended September 30, 2025. Always check tesla.com for the latest pricing and availability.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// decision picker
+const RECS = {
+  "price":        { trim: "Base RWD",        price: "$39,990", why: "Lowest entry point in the lineup. 321 miles of range and the same Juniper exterior as every higher trim." },
+  "awd-cheap":    { trim: "Base AWD",        price: "$41,990", why: "AWD traction and 4.6-sec 0–60 for only $2,000 more than the RWD. Same basic interior, but you get all-weather confidence." },
+  "range":        { trim: "Premium RWD",     price: "$44,990", why: "357 miles — the highest range of any 2026 Model Y. Full premium interior, Autopilot, and best efficiency thanks to single motor + biggest battery." },
+  "all-around":   { trim: "Premium RWD",     price: "$44,990", why: "If you don't need AWD, this is the value pick. Best range, full premium interior, Autopilot, all under $45k." },
+  "cold-luxury":  { trim: "Premium AWD",     price: "$48,990", why: "All-weather AWD with the full premium interior — heated/ventilated seats, panoramic roof, premium audio, the works." },
+  "family":       { trim: "Premium AWD",     price: "$48,990", why: "The only Model Y trim where the optional 7-seat third row is available. Add it on this trim only." },
+  "speed":        { trim: "Performance AWD", price: "$57,490", why: "3.3 seconds to 60 mph and 155 mph top speed. Supercar-rivaling acceleration in a practical SUV body." },
+  "sport":        { trim: "Performance AWD", price: "$57,490", why: "Adaptive suspension with Sport mode, sport seats, 21\" wheels, carbon trim. Built for driving dynamics first." },
+  "v2h":          { trim: "Performance AWD", price: "$57,490", why: "Only Model Y trim with V2L and V2H bi-directional charging. Use the car's battery to back up your home." },
+  "autopilot":    { trim: "Premium RWD",     price: "$44,990", why: "Cheapest trim with full Autopilot included as standard. Or step up to Premium AWD or Performance for the same feature set with AWD." }
+};
+document.querySelectorAll('#pickerOptions button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#pickerOptions button').forEach(b => b.classList.remove('selected'));
+    btn.classList.add('selected');
+    const key = btn.dataset.key;
+    const r = RECS[key];
+    if (!r) return;
+    const result = document.getElementById('pickerResult');
+    document.getElementById('resultTrim').textContent = r.trim;
+    document.getElementById('resultPrice').textContent = r.price + ' starting MSRP';
+    document.getElementById('resultRationale').textContent = r.why;
+    result.classList.add('show');
+  });
+});
+
+// active section in nav
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.id;
+      navLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+      });
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+sections.forEach(s => obs.observe(s));
+
+// reveal on scroll
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      revealObs.unobserve(e.target);
+    }
+  });
+}, { rootMargin: '0px 0px -10% 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+</script>
+
+</body>
+</html>
